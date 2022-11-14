@@ -1,4 +1,23 @@
 La planificación del laboratorio inicial seguirá la subida en esta página
+En la Iteración 1 se realizarán los casos de Uso:
+   > Añadir, editar y borrar información sobre los negocios.
+   Para poder satisfacer el requisito de mostrar la información sobre los negocios.
+En la Iteración 2:
+   > Mostrar la información de los caminos.
+   Para poder satisfacer el requisito de mostrar información.
+En la Iteración 3:
+   > Planificar las etapas
+   En función de la disponibilidad de los recursos y tiempos disponibles para el peregrino
+En la Iteración 4:
+   > Añadir Comentarios a los negocios
+   De aquellos incluidos en la red
+En la Iteración 5:
+   > Número de negocios
+   Por tipo y localización
+En la Iteración 6:
+   > Número de peregrinos
+   de aquellos que han usado y que están usando la aplicación
+
 ![asignación de horas](https://user-images.githubusercontent.com/73909685/201528648-0f1435f8-4cf7-480e-9557-b56c9d19f634.jpeg)
 ![planificación](https://user-images.githubusercontent.com/73909685/201528657-6da4b3f4-e6ce-43cb-a277-9233bc673ac3.jpeg)
 
