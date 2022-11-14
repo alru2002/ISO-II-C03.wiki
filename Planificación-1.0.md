@@ -1,5 +1,10 @@
 La planificación del laboratorio inicial seguirá la subida en esta página
 
+En la iteración 0 se ha realizado el siguiente diagrama de Casos de Uso para la planificación Inicial:
+
+![Diagrama de Casos de Uso General](https://user-images.githubusercontent.com/73909685/201659367-c8002fcc-b195-4b0d-9148-6ae07ec1242f.png)
+
+
 En la Iteración 1 se realizarán los casos de Uso:
 
 * Añadir, editar y borrar información sobre los negocios.
