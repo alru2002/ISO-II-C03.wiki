@@ -1,10 +1,11 @@
 La planificación del laboratorio inicial seguirá la subida en esta página
+# 
 En la Iteración 1 se realizarán los casos de Uso:
    > Añadir, editar y borrar información sobre los negocios.
-   Para poder satisfacer el requisito de mostrar la información sobre los negocios.
-En la Iteración 2:
+   Para poder satisfacer el requisito de mostrar la información sobre los negocios.# 
+# En la Iteración 2:
    > Mostrar la información de los caminos.
-   Para poder satisfacer el requisito de mostrar información.
+   Para poder satisfacer el requisito de mostrar información.# 
 En la Iteración 3:
    > Planificar las etapas
    En función de la disponibilidad de los recursos y tiempos disponibles para el peregrino
