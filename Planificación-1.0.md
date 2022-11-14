@@ -1,10 +1,10 @@
-# La planificación del laboratorio inicial seguirá la subida en esta página
+La planificación del laboratorio inicial seguirá la subida en esta página
 ## En la Iteración 1 se realizarán los casos de Uso:
    -Añadir, editar y borrar información sobre los negocios.
    Para poder satisfacer el requisito de mostrar la información sobre los negocios.
 ## En la Iteración 2:
    -Mostrar la información de los caminos.
-   Para poder satisfacer el requisito de mostrar información.# 
+   Para poder satisfacer el requisito de mostrar información.
 ## En la Iteración 3:
    -Planificar las etapas
    En función de la disponibilidad de los recursos y tiempos disponibles para el peregrino
@@ -20,7 +20,5 @@
 
 ![asignación de horas](https://user-images.githubusercontent.com/73909685/201528648-0f1435f8-4cf7-480e-9557-b56c9d19f634.jpeg)
 ![planificación](https://user-images.githubusercontent.com/73909685/201528657-6da4b3f4-e6ce-43cb-a277-9233bc673ac3.jpeg)
-
-
 
 [Planificación Laboratorio](https://github.com/alru2002/ISO-II-C03/files/9997514/Planificacion.Laboratorio.xlsx)
