@@ -5,10 +5,13 @@ En la iteración 0 se ha realizado el siguiente diagrama de Casos de Uso para la
 ![Diagrama de Casos de Uso General](https://user-images.githubusercontent.com/73909685/201659367-c8002fcc-b195-4b0d-9148-6ae07ec1242f.png)
 
 
+
 En la Iteración 1 se realizarán los casos de Uso:
 
 * Añadir, editar y borrar información sobre los negocios.
 * Para poder satisfacer el requisito de mostrar la información sobre los negocios.
+
+Le damos la prioridad máxima a las operaciones de gestión ya que estas son básicas 
 
 En la Iteración 2:
 
@@ -34,6 +37,8 @@ En la Iteración 6:
 
 * Número de peregrinos
 * De aquellos que han usado y que están usando la aplicación
+
+
 
 ![asignación de horas](https://user-images.githubusercontent.com/73909685/201528648-0f1435f8-4cf7-480e-9557-b56c9d19f634.jpeg)
 ![planificación](https://user-images.githubusercontent.com/73909685/201528657-6da4b3f4-e6ce-43cb-a277-9233bc673ac3.jpeg)
