@@ -6,6 +6,8 @@ Las características de calidad seleccionadas han sido:
 
 Estas características afectan a la planificación en forma de horas de trabajo reflejado en el diagrama de GANT. Ya que recogíamos un margen a la hora de realizar el calendario, este no se ve modificado a priori.
 
+![Casos de Uso 1 1](https://user-images.githubusercontent.com/73909685/202871923-e8b36cc0-c6c1-4e54-8c77-8443a85ae682.png)
+
 En la Iteración 1 se realizarán los casos de Uso:
 
 * Añadir, editar y borrar información sobre los negocios.
@@ -45,3 +47,7 @@ En la Iteración 6:
 * De aquellos que han usado y que están usando la aplicación
 
 La elección de los casos de uso de las iteraciones 5 y 6 han sido en base a la creencia de la necesidad de tener un control de los usuarios del sistema para medir el alcance de la misma.
+
+![planificación 1 1](https://user-images.githubusercontent.com/73909685/202871950-67b7953b-9c0f-4aea-9e3c-9ce58c8d5c21.png)
+
+![Asignación de horas 1 1](https://user-images.githubusercontent.com/73909685/202871948-690498d7-fda0-4b95-a5f8-088c2ac33b63.png)
