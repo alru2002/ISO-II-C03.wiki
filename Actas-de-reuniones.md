@@ -27,3 +27,9 @@ Día 5/11
 Día 12/11
 
 * Modificación del plan inicial para cuadrar con la fecha del final del cuatrimestre con un pequeño rango para posibles contingencias
+
+Día 19/11
+
+* Discusión de Características de calidad
+
+* Modificación de la planificación 1.0 y creación de la planificación 1.1
