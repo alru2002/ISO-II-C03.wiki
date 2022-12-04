@@ -33,3 +33,13 @@ Día 19/11
 * Discusión de Características de calidad
 
 * Modificación de la planificación 1.0 y creación de la planificación 1.1
+
+Día 26/11
+
+* Discusión sobre retraso en iteración 1
+
+* Se ha tomado la decisión de retrasar la fecha final e intentar adelantar el trabajo requerido en las iteraciones y de no ser posible, en un futuro hacer horas extras en fin de semana para adelantar trabajo.
+
+Día 28/11
+
+* Se ha solicitado a Fernando corregir un problema de equipo, este problema aun no se ha podido resolver a falta de hablar con alguien mas.
