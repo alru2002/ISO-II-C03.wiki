@@ -8,6 +8,6 @@ En la planificación de la Iteración 1 se han cometido los siguientes errores:
 
 Esto ha llevado el proyecto a tener un retraso de alrededor de una semana con respecto a la planificación quedando así la planificación:
 
-![Planificacion](https://user-images.githubusercontent.com/73909685/205504902-8d4a5182-50be-4340-8429-dc627de979d7.png)
+![Planificacion](https://user-images.githubusercontent.com/73909685/205976777-04c0c02f-9985-42a9-a244-c241698f350b.png)
 
-![Horasrecurso](https://user-images.githubusercontent.com/73909685/205504940-7f6b6542-30dd-4052-9223-e275aa613bdf.png)
+![Horasrecurso](https://user-images.githubusercontent.com/73909685/205976801-fd9f4290-db99-48ba-b098-c3263d39cf62.png)
