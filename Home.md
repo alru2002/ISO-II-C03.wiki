@@ -1,13 +1,15 @@
-Página Principal del grupo C3, constituido por:
+Página Principal del grupo C03.
 
-Representante:    Carlos Almagro Rubio
+**Componentes del equipo:**
 
-  Secretario:     Lorenzo Selas Santos
-
-                  Alonso Hurtado Lillo
-
-                  Pablo Mollá Gil
-
-                  Mattia Papari
-
-                  Manuel Sánchez Sánchez-Barba
+ - **Representante**:  Carlos Almagro Rubio
+  
+ - **Secretario**:     Lorenzo Selas Santos
+  
+ - Alonso Hurtado Lillo
+                  
+ - Pablo Mollá Gil
+                  
+ - Mattia Papari
+                  
+ - Manuel Sánchez Sánchez-Barba
