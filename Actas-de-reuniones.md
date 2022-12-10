@@ -43,3 +43,7 @@ Día 26/11
 Día 28/11
 
 * Se ha solicitado a Fernando corregir un problema de equipo, este problema aun no se ha podido resolver a falta de hablar con alguien mas.
+
+Día 4/11
+
+* Por motivos de tiempo se ha decidido usar los fines de semana para avanzar en el proyecto.
