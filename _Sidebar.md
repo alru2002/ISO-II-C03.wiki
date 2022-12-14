@@ -1,10 +1,10 @@
 ### HOME
 ---
-####[Home]( https://github.com/alru2002/ISO-II-C03/wiki)
+[Home]( https://github.com/alru2002/ISO-II-C03/wiki)
 
-#####[Autoevaluación y Experiencia](https://github.com/alru2002/ISO-II-C03/wiki/Autoevaluaci%C3%B3n-y-experiencia)
+[Autoevaluación y Experiencia](https://github.com/alru2002/ISO-II-C03/wiki/Autoevaluaci%C3%B3n-y-experiencia)
 
-######[Reuniones](https://github.com/alru2002/ISO-II-C03/wiki/Actas-de-reuniones)
+[Reuniones](https://github.com/alru2002/ISO-II-C03/wiki/Actas-de-reuniones)
 
 ### PLANIFICACIONES
 ---
