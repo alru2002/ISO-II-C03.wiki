@@ -34,5 +34,6 @@
 
 [Iteración 6](https://github.com/alru2002/ISO-II-C03/wiki/Resumen-Iteraci%C3%B3n-6)
 
-### PRUEBAS Y TESTING
+### TESTING
 ---
+[Principal]()
