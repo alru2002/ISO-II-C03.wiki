@@ -47,3 +47,7 @@ Día 28/11
 Día 4/11
 
 * Por motivos de tiempo se ha decidido usar los fines de semana para avanzar en el proyecto.
+
+Día 10/11
+
+* Se ha decidido ampliar la jornada del equipo manteniendo el tiempo de trabajo de cada uno para aumentar la productividad de cara a las ultimas Iteraciones
