@@ -36,4 +36,4 @@
 
 ### TESTING
 ---
-[Principal]()
+[Principal](https://github.com/alru2002/ISO-II-C03/wiki/Testing)
