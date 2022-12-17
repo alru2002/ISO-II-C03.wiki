@@ -1,7 +1,7 @@
 Enlace a los repositorios:
 
-Primer Problema:
+Primer Problema (Lorenzo Selas Santos):
 
-Segundo Problema:
+Segundo Problema (Manuel Sánchez Sánchez-Barba): 
 
-Tercer Problema:
+Tercer Problema ():
