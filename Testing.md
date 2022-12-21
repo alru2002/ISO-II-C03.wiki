@@ -4,4 +4,4 @@ Enlace a los repositorios:
 
 [Segundo Problema](https://github.com/sanchezbarba/ISO2-2022-C03-Testing-P2) (Manuel Sánchez Sánchez-Barba) 
 
-Tercer Problema ()
+[Tercer Problema](https://github.com/alru2002/ISO2-2022-C03-Testing-P3) (Carlos Almagro y Alonso Hurtado)
