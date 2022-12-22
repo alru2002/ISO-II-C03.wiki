@@ -6,6 +6,8 @@
 
 [Gestión de Calidad](https://github.com/alru2002/ISO-II-C03/wiki/Gesti%C3%B3n-de-Calidad)
 
+[Ejemplo de Trazabilidad](https://github.com/alru2002/ISO-II-C03/wiki/Ejemplo-de-Trazabilidad)
+
 [Autoevaluación y Experiencia](https://github.com/alru2002/ISO-II-C03/wiki/Autoevaluaci%C3%B3n-y-experiencia)
 
 ### PLANIFICACIONES
