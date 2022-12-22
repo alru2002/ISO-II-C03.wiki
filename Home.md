@@ -17,12 +17,14 @@
 
 **Tecnologías empleadas:**
 
--IDE: Eclipse
+ - IDE: Eclipse
 
--Lenguaje: Java
+ - Lenguaje: Java
 
--Gestión de versionado y branching: GitHub
+ - Gestión de versionado y branching: GitHub
 
--Infraestructura del proyecto: Maven
+ - Infraestructura del proyecto: Maven
 
--Testing: JUnit, JaCoCo, Surefire
+ - Testing: JUnit, JaCoCo, Surefire
+
+ - Software Adicional: Visual Paradigm 17.0
