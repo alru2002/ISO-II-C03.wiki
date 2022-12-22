@@ -1,0 +1,1 @@
+Las características de calidad de software elegidas han sido:
