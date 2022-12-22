@@ -10,8 +10,14 @@
 
 **Fase de Diseño**
 ----------------------------------
+Cliente
 
-![image](https://user-images.githubusercontent.com/114937716/207628241-6227f0c0-2612-4d2c-b0e5-ead997457433.png)
+![image](https://user-images.githubusercontent.com/115723072/209149562-9fc2e89b-14a5-43c0-aa01-114bd68ac3dc.png)
+
+Servidor
+
+![image](https://user-images.githubusercontent.com/115723072/209149767-840d3ddb-eca8-42d1-960a-b10692d2d2b8.png)
+
 
 **Fase de Implementación**
 ----------------------------------
