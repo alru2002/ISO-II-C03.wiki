@@ -2,6 +2,8 @@
 
 - Individual (Nota + Como he crecido como Ingeniero SW)
 
+
+
 **Carlos Almagro**
 
 **Alonso Hurtado** 
