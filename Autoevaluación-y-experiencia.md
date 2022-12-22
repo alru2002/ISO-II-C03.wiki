@@ -5,6 +5,8 @@
 
 
 **Carlos Almagro**
+
+
 Mi experiencia en la realización del proyecto a sido muy nutritiva ya que me ha permitido ser consciente y consecuente con lo que supone trabajar en un equipo de desarrollo. Como representante del grupo he asumido las tareas de coordinación y evaluación del trabajo hecho algo que en ocasiones ha sido tedioso no obstante  me ha hecho crecer como ingeniero de software el afrontar este tipo de dificultades, además me ha permitido ser conocer de la gama amplia de posibilidades que ofrece github para el desarrollo desde las issues hasta la wiki todo ello tiene una utilidad muy interesante que en este proyecto simple se ha dejado entrever, por lo que en un proyecto de gran magnitud el conocimiento y explotación de las utilidades que nos ofrecen portales como github es diferenciador además que nos puede suponer ahorrarnos mucho dinero. 
 
 Para concluir he de decir que creo que cumplido con mis funciones como representante del equipo y realizado el trabajo concienzuda y cuidadosamente respetando las indicaciones de los profesores, no obstante he de decir que he tenido algunos problemas con el Visual paradigm algunos por desconocimiento y otros porque en ocasiones el programa no guardaba los diagramas que hacia sim embargo no me importo volver a realizarlos. En cuanto al apartado de testing creo que es aspecto del trabajo que más me ha interesado la posibilidad que da junit de poner a prueba el funcionamiento de los programas sin realizar pruebas de dudosa calidad como imprimir los valores que nos interesaban... sinceramente esta herramienta junto a las estrategias de pruebas suponen un cambio de paradimga en mi persona a la hora de poner a prueba mis futuros proyectos.
