@@ -12,7 +12,8 @@
 **Fase de Diseño**
 ----------------------------------
 
-![image](https://user-images.githubusercontent.com/114937716/207630458-0b0bfbfd-d0d1-42d6-9834-b9a006ab18b9.png)
+![image](https://user-images.githubusercontent.com/114938651/209151035-5042ea38-9db3-4ece-9fa6-803baeeba479.png)
+![image](https://user-images.githubusercontent.com/114938651/209151093-518b4a46-97f2-499d-90d2-2de5f517b9df.png)
 
 **Fase de Implementación**
 ----------------------------------
