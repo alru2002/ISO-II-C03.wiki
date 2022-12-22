@@ -15,4 +15,4 @@ Fase de Implementación
 
 ![image](https://user-images.githubusercontent.com/114937716/207630607-39f6cd3e-6a4b-425b-86c6-32669d812502.png)
 
-Fase de Pruebas
+
