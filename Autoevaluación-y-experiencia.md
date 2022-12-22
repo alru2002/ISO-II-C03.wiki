@@ -11,7 +11,7 @@ Mi experiencia en la realización del proyecto a sido muy nutritiva ya que me ha
 
 Para concluir he de decir que creo que cumplido con mis funciones como representante del equipo y realizado el trabajo concienzuda y cuidadosamente respetando las indicaciones de los profesores, no obstante he de decir que he tenido algunos problemas con el Visual paradigm algunos por desconocimiento y otros porque en ocasiones el programa no guardaba los diagramas que hacia sin embargo no me importó volver a realizarlos. En cuanto al apartado de testing creo que es aspecto del trabajo que más me ha interesado la posibilidad que da junit de poner a prueba el funcionamiento de los programas sin realizar pruebas de dudosa calidad como imprimir los valores que nos interesaban... sinceramente esta herramienta junto a las estrategias de pruebas suponen un cambio de paradimga en mi persona a la hora de poner a prueba mis futuros proyectos.
 
- Por todo los expuesto junto al hecho de hicimos el trabajo con el handicap de ser uno menos creo que un 7,5 es una nota justa.
+ Por todo los expuesto junto al hecho de que hicimos el trabajo con el handicap de ser uno menos creo que un 7,5 es una nota justa.
 
 **Alonso Hurtado** 
 
