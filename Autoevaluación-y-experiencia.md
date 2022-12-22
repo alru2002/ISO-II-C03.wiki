@@ -1,11 +1,11 @@
-- Grupo (Nota + Ejemplo Trazabilidad + Experiencia como grupo)
+**Grupo** (Nota + Ejemplo Trazabilidad + Experiencia como grupo)
+-----------
 
-- Individual (Nota + Como he crecido como Ingeniero SW)
-
+**Individual** (Nota + Como he crecido como Ingeniero SW)
+-----------
 
 
 **Carlos Almagro**
-
 
 Mi experiencia en la realización del proyecto a sido muy nutritiva ya que me ha permitido ser consciente y consecuente con lo que supone trabajar en un equipo de desarrollo. Como representante del grupo he asumido las tareas de coordinación y evaluación del trabajo hecho algo que en ocasiones ha sido tedioso no obstante  me ha hecho crecer como ingeniero de software el afrontar este tipo de dificultades, además me ha permitido ser conocedor de la gama amplia de posibilidades que ofrece github para el desarrollo desde las issues hasta la wiki todo ello tiene una utilidad muy interesante que en este proyecto simple se ha dejado entrever, por lo que en un proyecto de gran magnitud el conocimiento y explotación de las utilidades que nos ofrecen portales como github es diferenciador además que nos puede suponer ahorrarnos mucho dinero. 
 
