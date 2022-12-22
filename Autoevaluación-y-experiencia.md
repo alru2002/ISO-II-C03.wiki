@@ -1,10 +1,10 @@
-**Grupo** (Nota + Experiencia como grupo)
+**Grupo** (Experiencia como grupo + Nota)
 -----------
 Tras unos meses de trabajo, llega la hora de valorar y evaluar nuestro trabajo como grupo, y que mejor manera que echar la vista atrás. Comenzamos el laboratorio con ganas de encontrar algo nuevo y diferente hasta lo ahora visto, y es aquí cuando, al leer el enunciado de la práctica, nos llega la sorpresa. Tenemos que desarrollar un proyecto sin realizar una implementación y codificación como hasta ahora lo habíamos visto. Nos enfrentamos a algo nuevo pero extraño y que nos cuesta comprender, es por esto que al inicio no sabíamos como planificar y organizarnos. Tras unas semanas de adaptación y continuos cambios en la planificación, conseguimos acabar la primera iteración no de la mejor manera posible. Después de la tormenta llegó la calma y con ello conseguimos realizar las iteraciones siguiendo la planificación y entendiendo la metodología de trabajo. A la vez intentamos mantener la wiki actualizada con los cambios e imprevistos que nos encontrabamos. Finalmente, el día 20/12 finalizaba nuestro proyecto basado en el PUD (Proceso Unificado de Desarrollo) y a su vez realizamos la parte de Testing enfrentándonos (de nuevo) a tecnologías aún no vistas.
 
 Hemos de mencionar que hemos tenido que adaptarnos a un trabajo pensado para realizar en grupos de seis, cuando éramos cinco integrantes. Aun así hemos logrado completar las seis iteraciones correspondientes y realizar el trabajo de la mejor manera que hemos podido, así como cuidar la documentación para consulta externa como es la wiki. Es por esto que creemos que la nota que nos evaluaría de una manera justa sería de 7,5/8 aproximadamente.
 
-**Individual** (Nota + Como he crecido como Ingeniero SW)
+**Individual** (Experiencia + Nota + Como he crecido como Ingeniero Software)
 -----------
 
 **Carlos Almagro**
