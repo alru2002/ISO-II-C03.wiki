@@ -6,6 +6,8 @@
 
 [Autoevaluación y Experiencia](https://github.com/alru2002/ISO-II-C03/wiki/Autoevaluaci%C3%B3n-y-experiencia)
 
+[Gestión de Calidad](https://github.com/alru2002/ISO-II-C03/wiki/Gesti%C3%B3n-de-Calidad)
+
 ### PLANIFICACIONES
 ---
 [Planificación 1.0](https://github.com/alru2002/ISO-II-C03/wiki/Planificaci%C3%B3n-1.0)
