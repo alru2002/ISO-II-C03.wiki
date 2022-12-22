@@ -13,3 +13,15 @@ Página Principal del grupo C03.
  - Mattia Papari
                   
  - Manuel Sánchez Sánchez-Barba
+
+**Tecnologías empleadas:**
+
+-IDE: Eclipse
+
+-Lenguaje: Java
+
+-Gestión de versionado y branching: GitHub
+
+-Infraestructura del proyecto: Maven
+
+-Testing: JUnit, JaCoCo, Surefire
