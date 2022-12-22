@@ -19,9 +19,13 @@ Servidor
 **Fase de Diseño**
 ------------------
 Cliente
-![image](https://user-images.githubusercontent.com/114937716/207629308-fedb0f65-8969-4f57-beb5-1687312368d8.png)
+
+![image](https://user-images.githubusercontent.com/115723072/209151815-52668649-0fb3-48a2-9eea-7bb20b4fff51.png)
+
 Servidor
-![image](https://user-images.githubusercontent.com/114937716/207629230-2deb9564-25cd-4c8a-a45d-ed95fda1a073.png)
+
+![image](https://user-images.githubusercontent.com/115723072/209151889-67b4169a-9ea7-4c6d-9cd6-06caf10f0f17.png)
+
 
 **Fase de Implementación**
 ------------------
