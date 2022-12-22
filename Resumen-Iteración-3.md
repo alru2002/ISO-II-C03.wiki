@@ -1,6 +1,10 @@
 **Fase de Requisitos**
 ----------------------------------
+Cliente
 
+
+
+Servidor
 ![image](https://user-images.githubusercontent.com/114938651/207629001-afc00267-ba09-46db-8381-6cfb52f8c438.png)
 
 **Fase de Análisis**
