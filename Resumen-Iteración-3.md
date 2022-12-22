@@ -2,6 +2,7 @@
 ----------------------------------
 Cliente
 
+![image](https://user-images.githubusercontent.com/115723072/209152937-3dbb1dde-345a-4812-84f3-aea379576f36.png)
 
 
 Servidor
@@ -15,9 +16,15 @@ Servidor
 
 **Fase de Diseño**
 ----------------------------------
+Cliente 
 
-![image](https://user-images.githubusercontent.com/114938651/207629320-d42028c9-8b92-4c12-b86a-0f4aa4bdbbb8.png)
-![image](https://user-images.githubusercontent.com/114938651/207629357-76a961bb-91d1-4521-af69-1956c8ade878.png)
+![image](https://user-images.githubusercontent.com/115723072/209153191-17950397-5c3a-4fcd-9c99-79cf5bbac428.png)
+
+
+Servidor 
+
+![image](https://user-images.githubusercontent.com/115723072/209153097-c9e550f3-c2d7-44c5-86a2-1739aab48bdf.png)
+
 
 **Fase de Implementación**
 ----------------------------------
