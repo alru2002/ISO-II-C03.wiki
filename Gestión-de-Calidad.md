@@ -17,5 +17,4 @@ modificado y la modularidad . Esto es importante a la hora del desarrollo ya que
 cambio de requisitos por parte del cliente el tiempo a invertir será menor que el
 tiempo de empezar de cero. Esta característica se relaciona con la de Pertinencia
 funcional pues ambas nos dan la oportunidad de obtener la trazabilidad del proyecto
-que es de gran ayuda para poder conseguir adaptarnos ante los cambios. Esta
-característica afecta a las fases tanto de análisis, diseño e implementación.
+que es de gran ayuda para poder conseguir adaptarnos ante los cambios. Por otro lado la parte de Modularidad nos la aporta Maven dándonos el servicio para crear la arquitectura de nuestro proyecto. Esta característica afecta a las fases tanto de análisis, diseño e implementación.
