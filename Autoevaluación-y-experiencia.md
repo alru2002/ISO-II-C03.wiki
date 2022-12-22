@@ -23,6 +23,14 @@ En cuanto a lo aprendido, he aprendido a utilizar mejor el github, una herramien
 
 **Pablo Mollá**
 
+Al fin llega la hora de cerrar este trabajo, narrando nuestra experiencia personal, y con ella nuestra autoevaluación, sinceramente el apartado más reconfortante y gratificante de este trabajo en grupo. Empezaré diciendo que no fue fácil la primera parte del trabajo, yo venía de otra universidad, teníamos un compañero que no entendía español, y aunque creo que tres compañeros sí que eran amigos y se llevaban bien, el resto llegábamos tarde, sin mucha idea y con pocas aportaciones al grupo.
+
+Sin embargo, poco a poco nos fuimos uniendo todos como podíamos, a mí aunque me dieron alojamiento tarde en Ciudad Real me incorporé al ritmo de las clases, tenía solapamiento y a algunas no podía acudir, a otras a veces llegaba tarde, pero el grupo siempre ha estado ahí. Es cierto que finalmente nos quedamos un compañero menos y aún así seguimos adelante, es justo reconocer que fui ayudado por todos los compañeros del grupo, Carlos Almagro fue nuestro representante y actuó de líder la gran parte del tiempo, me ayudó y prácticamente me dejó casi hecha la primera tarea explicándome todo paso a paso para que nos diera tiempo a entregarla, Alonso Hurtado unía todos nuestros proyectos y ayudaba un montón en la parte teórica, Lorenzo Selas era de los que más horas le ponían ayudándonos a todos, él ya había trabajado en algún proyecto y se notó un montón, y finalmente Manuel Sánchez incluso hacía trabajos que no le tocaban a él para ayudar al resto, no tengo más que buenas palabras para todos, y como autoevaluación diré que pude aportar bastante más y que quizá no me merezco tanta nota como otros compañeros por lo que me pondré un 6,5, y me gustaría que nuestro equipo tuviera un 7,5 ya que todos se lo merecen. En este proyecto he aprendido un montón, a organizar, a planificar, a realizar hitos, unir ramas… Fue un trabajo duro y ahora tiene su recompensa.
+
+Creo que como Ingeniero Software he crecido bastante y además he aprendido que el grupo trabajando junto no tiene límites y que podemos ser capaces de llevar todo adelante. Gracias a todos por el trabajo.
+
+
+
 **Manuel Sánchez**
 
 A la hora de trabajar en este laboratorio me he dado cuenta de varias cosas. En primer lugar, el trabajar en grupo en un proyecto de esta envergadura es más difícil de lo que parece, pues la coordinación, organización y planificación tiene mucho más valor del que creía que tenía. Por otro lado, la documentación y la estandarización, pues estar intentando descifrar el trabajo de otros nunca es de agrado.
