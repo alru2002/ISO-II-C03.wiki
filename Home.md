@@ -1,4 +1,5 @@
-Página Principal del grupo C03.
+**Página Principal del grupo C03**
+------------------
 
 **Componentes del equipo:**
 
