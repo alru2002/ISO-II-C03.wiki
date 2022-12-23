@@ -49,15 +49,17 @@ Carlos Almagro realizó la fase de diseño de la iteración 5, tras esto consult
 ------------------
 Alonso Hurtado realizó la fase de implementación de la iteración 5, tras esto consultó al representante para que aprobara el trabajo realizado en la correspondiente [issue](https://github.com/alru2002/ISO-II-C03/issues/33). Una vez dado el ok, se procede con el commit y se cierra la issue correspondiente por parte del integrante que realizó el trabajo.
 ![image](https://user-images.githubusercontent.com/114937716/209368932-1751e248-7c77-422c-a217-35cfaaaeca9c.png)
+![image](https://user-images.githubusercontent.com/114937716/209373258-6211fa8b-3d14-4641-95df-c3943f9204fa.png)
+
 
 **Fase de Pruebas**
 ------------------
 Pablo Mollá realizó la fase de pruebas de la iteración 5, como muestra en la correspondiente [issue](https://github.com/alru2002/ISO-II-C03/issues/34) se arroja el mensaje por el cual la pruebas se han pasado de manera correcta. En este caso, se prueba el Modulo Negocio según nuestra arquitectura Maven.
 
+
 **Pull Request**
 ------------------
 Por último, Alonso Hurtado solicitó el Pull Request, que fue aprobado por nuestro representante Carlos Almagro. Con esto, nuestra rama iteración 5 queda adherida a la rama main quedando así implementado el requisito correspondiente.
-
 ![image](https://user-images.githubusercontent.com/114937716/209368610-59a71773-37c2-496c-b38c-5167a1218380.png)
 
 
